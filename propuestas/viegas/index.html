@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1250 × Viegas</title>
+<meta name="description" content="Propuesta ajustada de marketing digital — 1250 para Viegas">
+<meta property="og:title" content="1250 × Viegas">
+<meta property="og:description" content="Una nueva forma de hacer crecer tus ventas y la imagen de tu empresa">
+<meta name="theme-color" content="#0a0a0a">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://1250-viegas.vercel.app/">
+<meta property="og:image" content="https://1250-viegas.vercel.app/img/studio.jpg">
+<meta property="og:image:width" content="1344">
+<meta property="og:image:height" content="752">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0a0a0a; --ink2:#151515; --cream:#f1ede6; --cream2:#e6e0d5;
+  --violet:#5429a6; --violet-2:#6d48b2; --lilac:#a58bff; --lilac-2:#c9b8ff; --lilac-3:#d9ceff;
+  --line-d:rgba(241,237,230,.12); --line-l:rgba(10,10,10,.12);
+  --sans:"Inter Tight",ui-sans-serif,system-ui,sans-serif;
+  --serif:"Instrument Serif",ui-serif,Georgia,serif;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+  --gut:clamp(16px,4vw,56px);
+  --ease:cubic-bezier(.2,.7,.1,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden;-webkit-text-size-adjust:100%;background:var(--ink)}
+body{background:var(--ink);color:var(--cream);font-family:var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+@supports(overflow:clip){html,body{overflow-x:clip}}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:1320px;margin:0 auto;padding:0 var(--gut)}
+.it{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0}
+.mono{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+.sec{position:relative;padding:clamp(80px,12vw,160px) 0}
+.light{background:var(--cream);color:var(--ink)}
+.purple{background:radial-gradient(120% 90% at 85% 0%,#7a52d6 0%,var(--violet) 40%,#2a1455 100%);color:var(--cream)}
+.label{display:flex;gap:12px;align-items:center;opacity:.55;margin-bottom:28px}
+.h2{font-size:clamp(40px,6.4vw,92px);line-height:.95;letter-spacing:-.045em;font-weight:500}
+.h2 .it{color:var(--lilac)}
+.light .h2 .it{color:var(--violet)}
+.lead{font-size:clamp(17px,1.6vw,21px);line-height:1.45;letter-spacing:-.01em;max-width:46ch}
+.body{font-size:15px;line-height:1.6;opacity:.75}
+.head{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:end;margin-bottom:clamp(48px,7vw,96px)}
+@media(max-width:860px){.head{grid-template-columns:1fr}}
+
+/* reveal */
+.rv{transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .rv{transform:translateY(18px)}
+.rv.in{opacity:1;transform:none}
+
+/* progress + nav */
+#bar{position:fixed;top:0;left:0;height:2px;width:0;background:var(--lilac);z-index:60}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;padding:18px var(--gut);display:flex;justify-content:space-between;align-items:center;transition:background .4s,backdrop-filter .4s}
+nav.solid{background:rgba(10,10,10,.6);backdrop-filter:blur(14px)}
+nav .logo{height:34px;color:var(--cream)}
+nav ul{list-style:none;display:flex;gap:4px;padding:5px;border:1px solid var(--line-d);border-radius:99px;background:rgba(10,10,10,.35);backdrop-filter:blur(10px)}
+nav ul a{display:block;padding:8px 14px;border-radius:99px;font-size:13px;opacity:.7;transition:.3s}
+nav ul a:hover{opacity:1}
+nav ul a.on{background:var(--cream);color:var(--ink);opacity:1}
+@media(max-width:980px){nav ul{display:none}}
+
+/* cursor */
+#cur{position:fixed;left:0;top:0;width:34px;height:34px;border:1px solid var(--lilac);border-radius:50%;pointer-events:none;z-index:70;transform:translate(-50%,-50%);transition:width .25s,height .25s,background .25s;mix-blend-mode:difference}
+#cur.big{width:70px;height:70px;background:rgba(165,139,255,.25)}
+@media(hover:none){#cur{display:none}}
+
+/* HERO */
+.hero{min-height:100vh;min-height:100svh;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:120px 0 56px;
+  background:radial-gradient(70% 60% at 10% 0%,rgba(84,41,166,.55),transparent 70%),radial-gradient(50% 50% at 90% 70%,rgba(109,72,178,.45),transparent 70%),var(--ink)}
+.hero>.wrap{width:100%}
+.grid-lines{position:absolute;inset:0;display:grid;grid-template-columns:repeat(6,1fr);padding:0 var(--gut);pointer-events:none}
+.grid-lines span{border-left:1px solid var(--line-d)}
+.grid-lines span:last-child{border-right:1px solid var(--line-d)}
+.hero .top{position:absolute;top:96px;left:0;right:0}
+.hero .top .wrap{display:flex;justify-content:space-between;border-top:1px solid var(--line-d);padding-top:18px;opacity:.6}
+.hero h1{font-size:clamp(64px,13.5vw,210px);line-height:.86;letter-spacing:-.06em;font-weight:500;position:relative;z-index:2}
+.hero h1 .l2{display:block;padding-left:.35em}
+.hero h1 .it{color:var(--lilac);letter-spacing:-.02em}
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:top}
+.hero h1 .w>span{display:inline-block}
+.js .hero h1 .w>span{transform:translateY(105%);animation:up 1.2s var(--ease) forwards}
+@keyframes up{to{transform:none}}
+.hero .foot{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-top:40px;position:relative;z-index:2;flex-wrap:wrap}
+.hero .foot p{font-size:clamp(18px,2vw,26px);line-height:1.2;letter-spacing:-.02em;max-width:22ch}
+.x{display:flex;align-items:center;gap:18px}
+.x .badge{background:var(--cream);border-radius:14px;padding:12px 18px}
+.x .badge img{height:30px;width:auto}
+.x .times{font-family:var(--serif);font-style:italic;font-size:34px;color:var(--lilac)}
+.ring{position:absolute;right:-8vw;top:50%;width:min(64vw,760px);aspect-ratio:1;transform:translateY(-50%);z-index:1;pointer-events:none}
+.ring svg{width:100%;height:100%}
+.ring .spin{transform-origin:50% 50%;animation:spin 40s linear infinite}
+.ring .spin2{transform-origin:50% 50%;animation:spin 70s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ring .core{position:absolute;inset:36%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#8f6cf0,var(--violet) 55%,#24124a);box-shadow:0 0 120px 30px rgba(84,41,166,.55);animation:breathe 6s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(1.06)}}
+.scroll-cue{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);width:1px;height:46px;background:linear-gradient(var(--lilac),transparent);animation:cue 2s ease-in-out infinite;z-index:2}
+@keyframes cue{0%{transform:translateX(-50%) scaleY(0);transform-origin:top}50%{transform:translateX(-50%) scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:translateX(-50%) scaleY(0);transform-origin:bottom}}
+
+/* EQUIPO */
+.team{display:grid;grid-template-columns:320px 1fr;gap:clamp(32px,6vw,100px)}
+@media(max-width:900px){.team{grid-template-columns:1fr}}
+.pillars{list-style:none;position:sticky;top:110px;align-self:start}
+.pillars li{display:flex;gap:16px;align-items:baseline;padding:16px 0;border-top:1px solid var(--line-l);font-size:20px;letter-spacing:-.02em;font-weight:500;cursor:default;transition:padding .4s var(--ease),color .3s}
+.pillars li:last-child{border-bottom:1px solid var(--line-l)}
+.pillars li small{font-family:var(--mono);font-size:10px;opacity:.45;font-weight:400}
+.pillars li:hover,.pillars li.on{padding-left:14px;color:var(--violet)}
+.pillars li .dot{width:7px;height:7px;border-radius:50%;background:var(--violet);margin-left:auto;transform:scale(0);transition:.3s;align-self:center}
+.pillars li:hover .dot,.pillars li.on .dot{transform:scale(1)}
+.team h2{font-size:clamp(36px,5vw,68px);line-height:1;letter-spacing:-.045em;font-weight:500;margin-bottom:40px}
+.team h2 .it{color:var(--violet)}
+.stat{display:flex;align-items:center;gap:24px;margin:0 0 40px;padding:28px 0;border-top:1px solid var(--line-l);border-bottom:1px solid var(--line-l)}
+.stat b{font-size:clamp(72px,10vw,140px);font-weight:500;letter-spacing:-.06em;line-height:.8;color:var(--violet)}
+.reveal-text{font-size:clamp(20px,2vw,27px);line-height:1.35;letter-spacing:-.02em;margin-bottom:48px}
+.js .reveal-text span{opacity:.15;transition:opacity .3s}
+.reveal-text span.lit{opacity:1}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+@media(max-width:640px){.cols2{grid-template-columns:1fr}}
+.cols2 p{font-size:15px;line-height:1.6;opacity:.75}
+
+/* 360 WHEEL */
+.wheel-wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,80px);align-items:center}
+@media(max-width:900px){.wheel-wrap{grid-template-columns:1fr}}
+.wheel{position:relative;width:100%;max-width:600px;aspect-ratio:1;margin:0 auto;touch-action:pan-y;display:none}
+.js .wheel{display:block}
+.wheel .center .nm{font-size:clamp(16px,2vw,20px);font-weight:500;letter-spacing:-.02em;margin-top:6px}
+.wheel svg{width:100%;height:100%;overflow:visible}
+.wheel .rot{transform-origin:300px 300px;transition:transform 1.1s var(--ease)}
+.node{cursor:pointer}
+.node circle.bg{fill:var(--ink2);stroke:var(--line-d);transition:fill .5s,stroke .5s,r .5s}
+.node text{fill:var(--cream);font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-anchor:middle;dominant-baseline:central;transition:fill .5s}
+.node.on circle.bg{fill:var(--lilac);stroke:var(--lilac)}
+.node.on text{fill:var(--ink)}
+.node .lbl{font-family:var(--sans);font-size:15px;letter-spacing:-.01em;font-weight:500;opacity:.55;transition:opacity .5s}
+.node.on .lbl{opacity:1;fill:var(--cream)}
+.wheel .center{position:absolute;inset:27%;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+  background:radial-gradient(circle at 40% 30%,rgba(143,108,240,.35),rgba(84,41,166,.15) 60%,transparent 75%)}
+.wheel .center .n{font-family:var(--serif);font-style:italic;font-size:clamp(48px,7vw,84px);color:var(--lilac);line-height:1}
+.wheel .center .deg{font-family:var(--mono);font-size:10px;letter-spacing:.2em;opacity:.5;margin-top:8px}
+.steps{list-style:none}
+.steps li{border-top:1px solid var(--line-d);cursor:pointer;transition:background .4s}
+.steps li:last-child{border-bottom:1px solid var(--line-d)}
+.steps .row{display:flex;align-items:center;gap:20px;padding:22px 4px}
+.steps .row .k{font-family:var(--mono);font-size:11px;opacity:.45;width:24px}
+.steps .row h3{font-size:clamp(28px,3.4vw,44px);letter-spacing:-.04em;font-weight:500;line-height:1;transition:color .4s,transform .5s var(--ease)}
+.steps .row .bar{margin-left:auto;width:64px;height:2px;background:var(--line-d);position:relative;overflow:hidden;border-radius:2px}
+.steps .row .bar i{position:absolute;inset:0;background:var(--lilac);transform:scaleX(0);transform-origin:left}
+.steps li.on .row h3{color:var(--lilac);transform:translateX(8px)}
+.steps li.on .row .bar i{animation:fill var(--dur,4.2s) linear forwards}
+.paused .steps li.on .row .bar i{animation-play-state:paused}
+@keyframes fill{to{transform:scaleX(1)}}
+.steps .desc{display:grid;grid-template-rows:1fr;transition:grid-template-rows .6s var(--ease)}
+.js .steps .desc{grid-template-rows:0fr}
+.steps .desc>div{overflow:hidden}
+.steps .desc p{padding:0 4px 24px 48px;font-size:16px;line-height:1.5;opacity:.7;max-width:40ch}
+.js .steps li.on .desc{grid-template-rows:1fr}
+
+/* VIEGAS */
+.photo{border-radius:0 0 0 220px;overflow:hidden;margin-bottom:clamp(56px,8vw,110px);position:relative;height:clamp(260px,42vw,560px)}
+.photo img{width:100%;height:120%;object-fit:cover;object-position:center 40%;will-change:transform}
+.lines-tabs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:56px}
+@media(max-width:800px){.lines-tabs{grid-template-columns:1fr}}
+.line-card{position:relative;border:1px solid var(--line-l);border-radius:28px;padding:32px;background:rgba(255,255,255,.35);transition:background .5s,color .5s,transform .5s var(--ease);overflow:hidden;cursor:pointer;text-align:left}
+.line-card:hover{transform:translateY(-4px)}
+.line-card .num{font-family:var(--serif);font-style:italic;font-size:64px;line-height:1;color:var(--violet);transition:color .5s}
+.line-card h3{font-size:clamp(24px,2.4vw,32px);letter-spacing:-.035em;font-weight:500;line-height:1.05;margin:18px 0 0}
+.line-card .more{display:grid;grid-template-rows:1fr;transition:grid-template-rows .6s var(--ease)}
+.js .line-card .more{grid-template-rows:0fr}
+.line-card .more>div{overflow:hidden}
+.line-card .more p{font-size:15px;line-height:1.6;opacity:.8;margin-top:16px}
+.line-card .plus{position:absolute;top:28px;right:28px;width:40px;height:40px;border-radius:50%;border:1px solid currentColor;display:grid;place-items:center;transition:transform .5s var(--ease)}
+.line-card.open{background:var(--ink);color:var(--cream)}
+.line-card.open .num{color:var(--lilac)}
+.js .line-card.open .more{grid-template-rows:1fr}
+.line-card.open .plus{transform:rotate(45deg)}
+.road{margin-top:64px;border:1px solid var(--line-l);border-radius:28px;padding:32px clamp(18px,3vw,40px) 28px;background:rgba(255,255,255,.35)}
+.road .rt{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:26px}
+.road .rt h3{font-size:clamp(24px,2.6vw,34px);letter-spacing:-.035em;font-weight:500;line-height:1}
+.road .rt h3 .it{color:var(--violet)}
+.gantt{--lab:220px;position:relative}
+.g-row{display:grid;grid-template-columns:var(--lab) 1fr;gap:16px;align-items:center;padding:7px 0;border-top:1px solid var(--line-l);transition:opacity .4s;position:relative;z-index:1}
+.g-row>*{min-width:0}
+.g-row .lb{font-size:14px;font-weight:500;letter-spacing:-.01em;line-height:1.2;display:flex;flex-direction:column;gap:3px}
+.g-row .lb small{font-family:var(--mono);font-size:9px;letter-spacing:.14em;text-transform:uppercase;opacity:.5;font-weight:400}
+.g-lane{display:grid;grid-template-columns:repeat(36,1fr);height:38px;position:relative}
+.g-head{border-top:0;padding-bottom:4px}
+.g-head .g-lane{height:auto}
+.g-head .wk{font-family:var(--mono);font-size:9px;letter-spacing:.12em;opacity:.5;border-left:1px solid var(--line-l);padding-left:6px;white-space:nowrap;overflow:hidden}
+.g-head .ph{font-size:12px;font-weight:600;padding:6px 10px;border-radius:99px;margin-bottom:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center}
+.g-head .ph.a{background:rgba(84,41,166,.12);color:var(--violet)}
+.g-head .ph.b{background:var(--violet);color:var(--cream)}
+.g-head .ph.c{background:var(--ink);color:var(--cream)}
+.seg{border-radius:99px;display:flex;align-items:center;padding:0 12px;font-size:12px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative;z-index:1;min-width:0;
+  transition:clip-path 1.2s var(--ease),filter .3s,transform .3s,box-shadow .3s;transition-delay:var(--d,0s),0s,0s,0s;cursor:default}
+.js .seg{clip-path:inset(0 100% 0 0 round 99px)}
+.js .road.in .seg{clip-path:inset(-6px -6px -6px -6px round 99px)}
+.scrub,.g-ctrl{display:none}
+.js .scrub{display:block}
+.js .g-ctrl{display:grid}
+.seg:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.seg.s1{background:linear-gradient(90deg,#7a52d6,var(--violet));color:var(--cream)}
+.seg.s2{background:var(--lilac-3);color:var(--ink)}
+.seg.s3{background:var(--violet);color:var(--cream)}
+.seg.s4{background:var(--lilac-2);color:var(--ink)}
+.seg.s5{background:var(--ink);color:var(--cream);justify-content:center;padding:0 4px}
+.seg.s6{background:repeating-linear-gradient(135deg,var(--ink) 0 10px,#2a2a2a 10px 20px);color:var(--cream)}
+.seg.gap{margin-left:3px}
+.g-row.dim{opacity:.32}
+.seg.now{box-shadow:0 0 0 2px var(--cream),0 0 0 4px var(--violet)}
+.g-grid{position:absolute;top:0;bottom:0;right:0;left:calc(var(--lab) + 16px);display:grid;grid-template-columns:repeat(36,1fr);pointer-events:none}
+.g-grid i{border-left:1px dashed rgba(10,10,10,.06)}
+.g-grid i.w{border-left:1px solid var(--line-l)}
+.g-grid i.e{border-left:2px solid var(--violet)}
+.scrub{position:absolute;top:58px;bottom:62px;width:2px;margin-left:-1px;background:var(--violet);z-index:3;pointer-events:none;transition:left .25s var(--ease)}
+.scrub::before{content:attr(data-l);position:absolute;top:0;left:50%;transform:translate(-50%,-100%);background:var(--violet);color:var(--cream);font-family:var(--mono);font-size:10px;letter-spacing:.08em;padding:4px 8px;border-radius:99px;white-space:nowrap}
+.g-ctrl{grid-template-columns:var(--lab) 1fr;gap:16px;align-items:center;margin-top:18px;padding-top:16px;border-top:1px solid var(--line-l)}
+.g-ctrl .play{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:500;padding:10px 16px;border-radius:99px;background:var(--ink);color:var(--cream);justify-self:start}
+.g-ctrl .play:focus-visible,.g-ctrl input:focus-visible{outline:2px solid var(--violet);outline-offset:3px}
+.g-ctrl input[type=range]{width:100%;appearance:none;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--violet) var(--p,0%),rgba(10,10,10,.12) var(--p,0%));outline:none}
+.g-ctrl input[type=range]::-webkit-slider-thumb{appearance:none;width:20px;height:20px;border-radius:50%;background:var(--cream);border:4px solid var(--violet);cursor:grab}
+.g-ctrl input[type=range]::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:var(--cream);border:4px solid var(--violet);cursor:grab}
+@media(max-width:760px){
+  .gantt{--lab:0px}
+  .g-row{grid-template-columns:1fr;gap:6px}
+  .g-head .lb,.g-ctrl>.sp{display:none}
+  .g-grid{left:0}
+  .js .g-ctrl{grid-template-columns:1fr}
+  .g-row{padding:10px 0}
+  .g-lane{height:22px}
+  .seg{font-size:0;padding:0}
+  .seg.s5{font-size:12px}
+  .g-head .ph{font-size:10px;padding:5px 4px}
+  .g-head .wk{font-size:8px;padding-left:3px;letter-spacing:.06em}
+  .g-head .wk:last-child{visibility:hidden}
+}
+.road .note{display:flex;gap:10px;align-items:flex-start;margin-top:22px;padding-top:18px;border-top:1px solid var(--line-l);font-size:14px;line-height:1.5;opacity:.75;max-width:80ch}
+.road .note svg{flex:none;margin-top:2px}
+
+/* SERVICES */
+.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+@media(max-width:800px){.svc{grid-template-columns:1fr}}
+.card{position:relative;border:1px solid rgba(241,237,230,.18);border-radius:28px;padding:clamp(24px,3vw,40px);min-height:300px;display:flex;flex-direction:column;justify-content:space-between;background:rgba(10,10,10,.12);overflow:hidden;transition:border-color .4s,transform .6s var(--ease)}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--mx,50%) var(--my,50%),rgba(201,184,255,.22),transparent 60%);opacity:0;transition:opacity .4s}
+.card:hover::before{opacity:1}
+.card:hover{border-color:rgba(241,237,230,.4)}
+.card .tp{display:flex;justify-content:space-between;align-items:center}
+.card .arrow{width:40px;height:40px;border-radius:50%;border:1px solid rgba(241,237,230,.3);display:grid;place-items:center;transition:transform .5s var(--ease),background .4s}
+.card:hover .arrow{transform:rotate(45deg);background:var(--cream);color:var(--ink)}
+.card h3{font-size:clamp(26px,2.6vw,36px);letter-spacing:-.04em;font-weight:500;margin:48px 0 14px;line-height:1}
+.card p{font-size:15px;line-height:1.55;opacity:.78;position:relative}
+.card p+p{margin-top:12px}
+.card.wide{grid-column:1/-1}
+.card .ia{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:7px 14px;border-radius:99px;background:rgba(241,237,230,.12);font-family:var(--mono);font-size:10px;letter-spacing:.16em}
+.card .ia i{width:7px;height:7px;border-radius:50%;background:var(--lilac);box-shadow:0 0 0 0 var(--lilac);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(165,139,255,0)}100%{box-shadow:0 0 0 0 rgba(165,139,255,0)}}
+
+/* PLAN TABS */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.tab{padding:12px 20px;border-radius:99px;border:1px solid var(--line-l);font-size:14px;font-weight:500;letter-spacing:-.01em;transition:.35s;display:flex;gap:10px;align-items:center}
+.tab small{font-family:var(--mono);font-size:9px;letter-spacing:.14em;opacity:.55}
+.tab:hover{border-color:var(--ink)}
+.tab.on{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.tab.on.v{background:var(--violet);border-color:var(--violet)}
+.panel-wrap{position:relative}
+.tabs{display:none}
+.js .tabs{display:flex}
+.panel+.panel{margin-top:16px}
+.js .panel+.panel{margin-top:0}
+.js .panel{display:none}
+.panel,.js .panel.on{display:grid}
+.panel{grid-template-columns:1fr 1.1fr;gap:clamp(24px,4vw,64px);border-radius:32px;padding:clamp(24px,4vw,56px);background:var(--cream2)}
+.js .panel.on{animation:pin .6s var(--ease)}
+.panel.v{background:linear-gradient(150deg,#6a43c4,var(--violet) 55%,#2f1760);color:var(--cream)}
+@media(max-width:860px){.panel{grid-template-columns:1fr}}
+@keyframes pin{from{opacity:0;transform:translateY(16px)}}
+.panel h3{font-size:clamp(32px,4vw,56px);letter-spacing:-.045em;font-weight:500;line-height:.95}
+.panel .pill{display:inline-block;margin-bottom:22px;padding:6px 12px;border-radius:99px;border:1px solid currentColor;opacity:.6}
+.chk{list-style:none}
+.chk li{display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--line-l);font-size:16px;line-height:1.45}
+.js .chk li{opacity:0;transform:translateX(-10px);animation:li .6s var(--ease) forwards}
+.panel.v .chk li{border-color:rgba(241,237,230,.18)}
+.chk li::before{content:"+";font-family:var(--mono);color:var(--violet);flex:none}
+.panel.v .chk li::before{color:var(--lilac-2)}
+@keyframes li{to{opacity:1;transform:none}}
+.chk .ia{font-weight:600}
+.cal{margin-top:36px}
+.cal .grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.cal .d{aspect-ratio:1;border-radius:10px;background:rgba(241,237,230,.08);border:1px solid rgba(241,237,230,.12);position:relative;font-family:var(--mono);font-size:9px;padding:5px;opacity:.6;transition:background .3s,opacity .3s}
+.cal .d.seen{background:rgba(241,237,230,.2);opacity:1}
+.cal .d.seen::after{content:"";position:absolute;right:6px;bottom:6px;width:5px;height:5px;border-radius:50%;background:var(--cream)}
+.cal .d.adj{border-color:var(--lilac-2)}
+.cal .d.adj.seen{background:var(--lilac-2);color:var(--ink)}
+.cal .d.adj.seen::after{width:auto;height:auto;background:none;content:"↻";font-size:14px;right:6px;bottom:2px;color:var(--ink)}
+.cal .lg{display:flex;gap:18px;margin-top:14px;font-size:12px;opacity:.8;flex-wrap:wrap}
+.cal .lg span{display:flex;gap:8px;align-items:center}
+.cal .lg i{width:12px;height:12px;border-radius:4px;background:rgba(241,237,230,.2)}
+.cal .lg i.a{background:var(--lilac-2)}
+.flow{list-style:none;margin-top:28px;display:grid;gap:8px;counter-reset:f}
+.flow li{counter-increment:f;display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;padding:14px 18px;border-radius:16px;background:rgba(10,10,10,.06);font-size:15px;line-height:1.35}
+.flow li::before{content:"0" counter(f);font-family:var(--serif);font-style:italic;font-size:26px;line-height:1;color:var(--violet)}
+.flow li:nth-child(2){background:var(--ink);color:var(--cream)}
+.flow li:nth-child(2)::before{color:var(--lilac)}
+.flow .mono{display:block;font-size:10px;opacity:.6;margin-bottom:4px}
+.foot-note{margin-top:28px;padding:18px 22px;border-radius:18px;border:1px dashed rgba(10,10,10,.25);font-size:14px;line-height:1.5}
+.drive{display:flex;align-items:center;gap:14px;margin-top:28px;padding:18px;border-radius:18px;background:rgba(10,10,10,.06)}
+.drive .fold{width:48px;height:38px;position:relative}
+.drive .fold::before{content:"";position:absolute;left:0;top:0;width:20px;height:8px;border-radius:4px 4px 0 0;background:var(--violet)}
+.drive .fold::after{content:"";position:absolute;left:0;right:0;bottom:0;top:6px;border-radius:0 6px 6px 6px;background:var(--violet)}
+.drive .files{display:flex;gap:6px}
+.drive .files i{width:22px;height:28px;border-radius:4px;background:var(--cream);border:1px solid var(--line-l);animation:drop 3s var(--ease) infinite;opacity:0}
+.drive .files i:nth-child(2){animation-delay:.4s}.drive .files i:nth-child(3){animation-delay:.8s}.drive .files i:nth-child(4){animation-delay:1.2s}
+@keyframes drop{0%{opacity:0;transform:translateX(40px)}20%,70%{opacity:1;transform:none}100%{opacity:0;transform:translateX(-30px) scale(.6)}}
+
+/* ECOMMERCE TIMELINE */
+.tl{position:relative;max-width:980px;margin:0 auto}
+.tl .rail{position:absolute;left:27px;top:0;bottom:0;width:1px;background:var(--line-d)}
+.tl .rail i{position:absolute;left:0;top:0;width:1px;height:0;background:linear-gradient(var(--lilac),var(--violet));box-shadow:0 0 12px var(--lilac)}
+.tl .grp{font-family:var(--mono);font-size:11px;letter-spacing:.18em;opacity:.55;padding:0 0 28px 80px;position:relative}
+.tl .grp+.step,.tl .step+.grp{margin-top:0}
+.tl .grp.g2{padding-top:40px}
+.step{position:relative;padding:0 0 22px 80px}
+.step .pt{position:absolute;left:8px;top:18px;width:40px;height:40px;border-radius:50%;background:var(--ink);border:1px solid var(--line-d);display:grid;place-items:center;font-family:var(--mono);font-size:10px;transition:background .5s,border-color .5s,color .5s}
+.step.lit .pt{background:var(--lilac);border-color:var(--lilac);color:var(--ink)}
+.step .box{border:1px solid var(--line-d);border-radius:24px;padding:24px 28px;background:var(--ink2);transition:border-color .5s,transform .6s var(--ease),opacity .6s}
+.js .step .box{opacity:.6;transform:translateX(12px)}
+.js .step.lit .box{opacity:1;transform:none}
+.step:hover .box{border-color:rgba(165,139,255,.5)}
+.step h4{font-size:clamp(20px,2.2vw,28px);letter-spacing:-.03em;font-weight:500;line-height:1.1;margin-bottom:10px}
+.step p{font-size:15px;line-height:1.55;opacity:.7;max-width:62ch}
+.step ul{list-style:none;margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+.step ul li{padding:8px 14px;border-radius:99px;border:1px solid rgba(165,139,255,.35);font-size:13px;color:var(--lilac-3)}
+.calc{margin-top:16px;padding:20px;border-radius:18px;background:rgba(165,139,255,.08);border:1px solid rgba(165,139,255,.25)}
+.calc .r{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+.calc .big{font-size:40px;font-weight:500;letter-spacing:-.05em}
+.calc .big small{font-family:var(--mono);font-size:11px;letter-spacing:.12em;opacity:.6;margin-left:6px}
+.calc .add{font-family:var(--mono);font-size:13px;color:var(--lilac)}
+.calc input[type=range]{width:100%;margin:16px 0 8px;appearance:none;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--lilac) var(--p,50%),rgba(241,237,230,.15) var(--p,50%));outline:none}
+.calc input[type=range]::-webkit-slider-thumb{appearance:none;width:22px;height:22px;border-radius:50%;background:var(--cream);border:4px solid var(--violet);cursor:grab}
+.calc input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--cream);border:4px solid var(--violet);cursor:grab}
+.calc .ticks{display:flex;justify-content:space-between;font-family:var(--mono);font-size:10px;opacity:.4}
+.calc .cap{font-size:13px;opacity:.65;margin-top:12px;line-height:1.5}
+.phone{position:sticky;top:120px}
+
+/* BUDGET */
+.bud-top{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-bottom:56px}
+.bud-top .vg{background:var(--cream);border-radius:16px;padding:14px 22px}
+.bud-top .vg img{height:38px;width:auto}
+.plan{display:grid;grid-template-columns:1fr 1fr;border-radius:36px;overflow:hidden;margin-bottom:18px;border:1px solid rgba(241,237,230,.15);transition:transform .6s var(--ease)}
+.plan:hover{transform:translateY(-4px)}
+@media(max-width:820px){.plan{grid-template-columns:1fr}}
+.plan .l{padding:clamp(28px,4vw,52px);background:rgba(10,10,10,.35);display:flex;flex-direction:column;gap:22px}
+.plan .l .n{font-family:var(--serif);font-style:italic;font-size:72px;line-height:.8;color:var(--lilac)}
+.plan .l h3{font-size:clamp(34px,4vw,52px);letter-spacing:-.045em;font-weight:500;line-height:.95}
+.plan .l ul{list-style:none}
+.plan .l li{padding:10px 0;border-top:1px solid rgba(241,237,230,.14);font-size:16px;display:flex;gap:12px}
+.plan .l li::before{content:"→";opacity:.5;font-family:var(--mono)}
+.chip{align-self:flex-start;padding:10px 18px;border-radius:99px;background:var(--lilac-2);color:var(--ink);font-size:13px;letter-spacing:.06em;margin-top:auto}
+.chip b{font-weight:700}
+.months{display:flex;gap:5px}
+.months i{flex:1;height:26px;border-radius:6px;background:rgba(241,237,230,.1);position:relative;transition:background .4s}
+.months i.p{background:var(--lilac-2)}
+.months i.p::after{content:"●";position:absolute;inset:0;display:grid;place-items:center;font-size:8px;color:var(--ink)}
+.plan .r{padding:clamp(28px,4vw,52px);background:var(--cream);color:var(--ink);display:flex;flex-direction:column;justify-content:space-between;gap:32px;position:relative}
+.plan .r .star{position:absolute;top:clamp(28px,4vw,52px);right:clamp(28px,4vw,52px);width:34px;height:34px;animation:spin 14s linear infinite}
+.plan .r p.inc{font-size:19px;line-height:1.35;letter-spacing:-.015em;max-width:24ch;margin-top:14px}
+.price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.price b{font-size:clamp(48px,6vw,84px);font-weight:500;letter-spacing:-.06em;line-height:.9}
+.price em{font-family:var(--serif);font-size:22px}
+.price .iva{font-family:var(--mono);font-size:12px;letter-spacing:.1em;opacity:.6}
+.terms{border-top:1px solid var(--line-l);padding-top:14px;font-size:13px;line-height:1.6}
+.terms span{opacity:.6;display:block;font-size:11px}
+.plan.e .r{background:var(--ink);color:var(--cream)}
+.plan.e .r .terms{border-color:var(--line-d)}
+.price .quote{letter-spacing:-.05em}.price .quote .it{color:var(--lilac);letter-spacing:-.02em}
+
+/* FOOTER */
+footer{padding:80px 0 40px;background:var(--ink);overflow:hidden;position:relative}
+footer .big{font-size:clamp(120px,30vw,440px);font-weight:500;letter-spacing:-.08em;line-height:.75;color:transparent;-webkit-text-stroke:1px rgba(241,237,230,.18);text-align:center;user-select:none}
+footer .row{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:48px;padding-top:24px;border-top:1px solid var(--line-d);opacity:.6}
+footer svg{height:36px;color:var(--cream)}
+
+/* MOBILE */
+.cal .grid:empty,.months:empty{display:none}
+@media(max-width:700px){
+  :root{--gut:20px}
+  nav{background:rgba(10,10,10,.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:14px var(--gut)}
+  nav .logo{height:28px}
+  .hero{padding:110px 0 64px}
+  .hero .top{top:76px}
+  .hero .top .wrap span:nth-child(2){display:none}
+  .grid-lines{grid-template-columns:repeat(3,1fr)}
+  .grid-lines span:nth-child(n+4){display:none}
+  .ring{width:118vw;right:-52vw;top:30%;opacity:.75}
+  .hero h1{font-size:clamp(58px,18vw,90px)}
+  .hero .foot{gap:24px;margin-top:28px}
+  .x .badge{padding:10px 14px}.x .badge img{height:24px}
+  .x svg{height:40px!important}
+  .sec{padding:84px 0}
+  .h2{font-size:clamp(40px,12vw,56px)}
+  .head{gap:20px;margin-bottom:40px}
+  .label{margin-bottom:18px}
+  .pillars{position:static}
+  .pillars li{font-size:18px;padding:13px 0}
+  .stat{gap:16px}
+  .reveal-text{font-size:21px}
+  .node .lbl{display:none}
+  .node text{font-size:17px}
+  .wheel{max-width:360px}
+  .steps .row{padding:18px 2px;gap:14px}
+  .steps .desc p{padding:0 2px 20px 38px}
+  .photo{border-radius:0 0 0 90px;height:280px;margin-bottom:56px}
+  .lines-tabs{margin-top:28px}
+  .line-card{padding:24px;border-radius:24px}
+  .line-card .plus{top:20px;right:20px}
+  .line-card .num{font-size:52px}
+  .road{padding:24px 16px 20px;margin-top:40px;border-radius:24px}
+  .card{min-height:0;border-radius:24px}
+  .card h3{margin:28px 0 12px}
+  .tabs{flex-wrap:nowrap;overflow-x:auto;margin:0 calc(-1 * var(--gut)) 20px;padding:0 var(--gut) 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{white-space:nowrap;flex:none;padding:11px 16px}
+  .panel{border-radius:24px;padding:24px 20px}
+  .chk li{font-size:15px;padding:12px 0}
+  .cal{margin-top:24px}.cal .grid{gap:4px}.cal .d{border-radius:8px;padding:3px}
+  .tl .rail{left:17px}
+  .tl .grp{padding-left:50px;font-size:10px;line-height:1.5}
+  .step{padding:0 0 16px 50px}
+  .step .pt{left:0;top:16px;width:34px;height:34px;font-size:9px}
+  .step .box{padding:20px;border-radius:20px}
+  .step ul li{font-size:12px;padding:7px 12px}
+  .calc{padding:16px}.calc .big{font-size:34px}
+  .bud-top{margin-bottom:32px}
+  .bud-top .vg{padding:10px 16px}.bud-top .vg img{height:28px}
+  .plan{border-radius:26px}
+  .plan .l .n{font-size:56px}
+  .plan .r .star{width:26px;height:26px}
+  .price b{font-size:clamp(44px,13vw,60px)}
+  footer{padding:56px 0 32px}
+}
+@media(hover:none){.plan:hover,.line-card:hover,.seg:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv,.js .chk li{opacity:1;transform:none}.js .hero h1 .w>span{transform:none}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<div id="cur"></div>
+
+<nav id="nav">
+  <a href="#top" aria-label="1250"><svg class="logo" viewBox="0 0 230 300" fill="currentColor"><path id="lg" d="M165.3,153.9c-35.7,0-61.9,29.9-61.9,70.9c0,0.7,0,1.4,0,2c-7.8-13.2-23-20.3-41.2-20.3c-17.7,0-36.5,6.4-46.8,21.2l7.2-36.7h80.8l8.8-45.8h86.5l9.9-51.8h-1.9c-7.4,13.8-21,16.9-52.8,16.9h-18.4c36.7-17.9,68.1-35.300,68.1-64.1c0-22.1-18.6-39.8-51.6-39.8c-27.4,0-52.2,16.5-52.2,34.9c0,10.3,6.600,16.9,16.3,16.9c19.4,0,23.9-24.7,20.8-49.1c15.5,5.6,25,21.5,25,43.1c0,36.5-27.4,58.8-63.4,90.5c-9.4-4.500-12.2-15-12.2-39.7V4.4h-1.7L21.4,47.7l0.6,1.6l3.9-0.8c11.3-2.3,17.5,2.7,17.5,16.3V103c0,27.4-3.500,37.3-15.5,41v1.2h69.7h4.1h8.2c-7.7,12-24.7,11.6-56.5,11.6H25.9l-14.2,75.5l1.2,0.2c7.4-6.8,16.9-9.5,26-9.5c19.2,0,28.5,12.6,28.5,32.4c0,20.2-9.5,35.1-28.5,37.5c3.900-22.1-0.4-44.3-19.2-44.300c-9.9,0-16.9,6.600-16.9,16.9c0,18.6,22.5,30.1,49.1,30.1c31.3,0,53.9-15,56.9-40.4c9.5,24.5,30.5,40.4,56.7,40.4c35.5,0,61.7-29.9,61.7-70.9C227.2,183.8,201,153.9,165.3,153.9 M165.5,293.7c-13.6,0-18.4-20-18.4-68.9s4.9-68.9,18.2-68.9c13.4,0,18.2,20,18.2,68.9S178.9,293.7,165.5,293.7"/></svg></a>
+  <ul id="menu">
+    <li><a href="#equipo">Equipo</a></li>
+    <li><a href="#metodo">¿Cómo trabajamos?</a></li>
+    <li><a href="#viegas">Viegas</a></li>
+    <li><a href="#servicio">Servicio</a></li>
+    <li><a href="#plan">Plan mensual</a></li>
+    <li><a href="#presupuesto">Presupuesto</a></li>
+  </ul>
+  <div class="mono" style="opacity:.6">1250 × Viegas</div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="grid-lines"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="top"><div class="wrap mono"><span>Creative Brand Marketing</span><span>Viegas</span><span>1250</span></div></div>
+  <div class="ring" id="ring" aria-hidden="true">
+    <svg viewBox="0 0 600 600">
+      <defs><path id="circ" d="M300,300 m-250,0 a250,250 0 1,1 500,0 a250,250 0 1,1 -500,0"/><path id="circ2" d="M300,300 m-190,0 a190,190 0 1,1 380,0 a190,190 0 1,1 -380,0"/></defs>
+      <circle cx="300" cy="300" r="285" fill="none" stroke="rgba(241,237,230,.08)"/>
+      <circle cx="300" cy="300" r="220" fill="none" stroke="rgba(241,237,230,.1)"/>
+      <g class="spin"><text font-family="JetBrains Mono" font-size="15" letter-spacing="9" fill="rgba(241,237,230,.45)"><textPath href="#circ">PENSAMOS · DEFINIMOS · EJECUTAMOS · MEDIMOS · EVOLUCIONAMOS · </textPath></text><circle cx="550" cy="300" r="6" fill="#a58bff"/></g>
+      <g class="spin2"><text font-family="Instrument Serif" font-style="italic" font-size="22" letter-spacing="2" fill="rgba(165,139,255,.55)"><textPath href="#circ2">Creative Brand Marketing — Creative Brand Marketing — Creative Brand Marketing —</textPath></text></g>
+    </svg>
+    <div class="core"></div>
+  </div>
+  <div class="wrap">
+    <h1><span class="w"><span>Creative</span></span><br><span class="w l2"><span style="animation-delay:.12s">Brand</span></span><br><span class="w"><span class="it" style="animation-delay:.24s">Marketing</span></span></h1>
+    <div class="foot">
+      <p class="rv">Una nueva forma de hacer crecer tus ventas y la imagen de tu empresa</p>
+      <div class="x rv"><svg viewBox="0 0 230 300" style="height:48px;color:var(--cream)" fill="currentColor"><use href="#lg"/></svg><span class="times">×</span><span class="badge"><img src="img/viegas.png" alt="Viegas"></span></div>
+    </div>
+  </div>
+  <div class="scroll-cue"></div>
+</header>
+
+<!-- EQUIPO -->
+<section class="sec light" id="equipo">
+  <div class="wrap team">
+    <ul class="pillars rv" id="pillars">
+      <li><small>01</small>Análisis de posicionamiento<span class="dot"></span></li>
+      <li><small>02</small>Construcción de marca<span class="dot"></span></li>
+      <li><small>03</small>Definición de mensajes<span class="dot"></span></li>
+      <li><small>04</small>Dirección creativa<span class="dot"></span></li>
+      <li><small>05</small>Coherencia visual y conceptual<span class="dot"></span></li>
+      <li><small>06</small>Acompañamiento en decisiones de comunicación.<span class="dot"></span></li>
+    </ul>
+    <div>
+      <div class="label mono">(01)</div>
+      <h2 class="rv">Un equipo que combina marketing digital, branding y <span class="it">visión de negocio</span>.</h2>
+      <div class="stat rv"><b><span data-count="15">15</span>+</b><span class="lead" style="max-width:20ch">años acompañando a empresas</span></div>
+      <p class="reveal-text" id="rt">Después de más de 15 años acompañando a empresas en procesos de construcción de marca y comunicación, entendemos que los mejores resultados se logran cuando la estrategia, la creatividad y la ejecución trabajan en la misma dirección.</p>
+      <div class="cols2 rv">
+        <p>Las acciones de marketing digital son fundamentales para generar visibilidad, oportunidades comerciales y crecimiento. Pero su impacto es mayor cuando forman parte de una visión más amplia de marca y posicionamiento.</p>
+        <p>Por eso combinamos experiencia en branding, comunicación y diseño estratégico con el trabajo de nuestros especialistas en marketing digital y performance, para que cada campaña, contenido y acción contribuya tanto a los objetivos comerciales de corto plazo como a la construcción de valor de la marca en el tiempo.</p>
+        <p>Nuestro rol es ayudar a que la comunicación sea consistente, relevante y alineada con los desafíos del negocio, integrando la gestión cotidiana del marketing con una mirada estratégica de largo plazo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- METODO 360 -->
+<section class="sec" id="metodo" style="background:radial-gradient(60% 50% at 0% 100%,rgba(84,41,166,.35),transparent 70%),var(--ink)">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="label mono">(02)</div><h2 class="h2 rv">¿Cómo <span class="it">trabajamos</span>?</h2></div>
+      <p class="lead rv">Ofrecemos un <b>servicio mensual</b> que combina estrategia digital, gestión de campañas publicitarias y seguimiento de resultados, con edición de contenidos sobre el material que graba tu equipo.</p>
+    </div>
+    <div class="wheel-wrap" id="cyc">
+      <div class="wheel rv">
+        <svg viewBox="0 0 600 600" aria-hidden="true">
+          <defs>
+            <marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#a58bff" stroke-width="1.5"/></marker>
+          </defs>
+          <circle cx="300" cy="300" r="210" fill="none" stroke="rgba(241,237,230,.1)" stroke-dasharray="2 6"/>
+          <circle id="prog" cx="300" cy="300" r="210" fill="none" stroke="#a58bff" stroke-width="2" stroke-linecap="round" transform="rotate(-90 300 300)" stroke-dasharray="1319.47" stroke-dashoffset="1319.47" style="transition:stroke-dashoffset 1.1s cubic-bezier(.2,.7,.1,1)"/>
+          <g class="rot" id="rot"></g>
+        </svg>
+        <div class="center"><div class="n" id="cn">01</div><div class="nm" id="cnm">Pensamos</div><div class="deg mono" id="cd">0°</div></div>
+      </div>
+      <ul class="steps" id="steps">
+        <li><div class="row"><span class="k">01</span><h3>Pensamos</h3><span class="bar"><i></i></span></div><div class="desc"><div><p>Analizamos el negocio, el mercado, la competencia y los objetivos comerciales.</p></div></div></li>
+        <li><div class="row"><span class="k">02</span><h3>Definimos</h3><span class="bar"><i></i></span></div><div class="desc"><div><p>Construimos estrategias de comunicación y prioridades para cada etapa.</p></div></div></li>
+        <li><div class="row"><span class="k">03</span><h3>Ejecutamos</h3><span class="bar"><i></i></span></div><div class="desc"><div><p>Desarrollamos contenidos, campañas y acciones coordinadas.</p></div></div></li>
+        <li><div class="row"><span class="k">04</span><h3>Medimos</h3><span class="bar"><i></i></span></div><div class="desc"><div><p>Analizamos resultados y detectamos oportunidades de mejora.</p></div></div></li>
+        <li><div class="row"><span class="k">05</span><h3>Evolucionamos</h3><span class="bar"><i></i></span></div><div class="desc"><div><p>Ajustamos continuamente la comunicación para fortalecer la marca y mejorar el rendimiento.</p></div></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- VIEGAS -->
+<section class="light" id="viegas" style="padding-bottom:clamp(80px,12vw,160px)">
+  <div class="photo" id="photo"><img src="img/studio.jpg" alt="Estudio 1250"></div>
+  <div class="wrap">
+    <div class="head" style="margin-bottom:0">
+      <div><div class="label mono">(03)</div><h2 class="h2 rv">Una nueva etapa para <span class="it">Viegas</span></h2></div>
+      <div class="rv">
+        <p class="lead" style="margin-bottom:18px">Después de haber acompañado a Viegas en el desarrollo de su identidad de marca y packaging, proponemos dar continuidad a ese trabajo con un acompañamiento enfocado en estrategia digital, campañas publicitarias y análisis de resultados.</p>
+      </div>
+    </div>
+    <p class="body rv" style="max-width:70ch;margin-top:32px;margin-left:auto">La gestión diaria de redes sociales sigue en manos del equipo de Viegas. Nosotros nos sumamos donde más impacto generamos: definir la estrategia, planificar y gestionar las campañas, medir los resultados y transformar el material que graban en contenido editado y listo para publicar. Buscamos que cada acción contribuya a consolidar el posicionamiento de Viegas y acompañar sus objetivos de crecimiento.</p>
+    <p class="mono rv" style="margin-top:56px;opacity:.6">Para ello, planteamos dos líneas de trabajo complementarias:</p>
+    <div class="lines-tabs">
+      <button class="line-card open rv" data-acc>
+        <span class="plus"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 1v12M1 7h12" stroke="currentColor" stroke-width="1.5"/></svg></span>
+        <div class="num">01.</div>
+        <h3>Marketing digital y edición de contenidos</h3>
+        <div class="more"><div>
+          <p>Un servicio mensual que contempla el análisis inicial del negocio, la definición de audiencias y objetivos, la planificación y gestión de campañas publicitarias orientadas a resultados comerciales, y el análisis y seguimiento de lo que vayamos trabajando.</p>
+          <p>Se complementa con un esquema de edición en modalidad híbrida: el equipo de Viegas graba y nos envía el material crudo, y nosotros nos ocupamos del guion, la edición y el diseño de las piezas.</p>
+        </div></div>
+      </button>
+      <button class="line-card rv" data-acc>
+        <span class="plus"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 1v12M1 7h12" stroke="currentColor" stroke-width="1.5"/></svg></span>
+        <div class="num">02.</div>
+        <h3>Desarrollo e implementación de e-commerce</h3>
+        <div class="more"><div>
+          <p>Como parte de esta propuesta, contemplamos también el desarrollo de un canal de venta online propio para Viegas.</p>
+          <p>Entendemos que se trata de un proyecto que requiere un abordaje específico, ya que su implementación no se limita al desarrollo tecnológico de una tienda, sino que involucra definiciones comerciales y operativas, organización del catálogo, integración con sistemas de stock, configuración de medios de pago y logística, capacitación y puesta en funcionamiento.</p>
+          <p>Por este motivo, proponemos presentarlo como un proyecto independiente, con alcance, presupuesto y cronograma propio, y planificar su implementación de manera coordinada con el trabajo mensual de marketing y comunicación.</p>
+        </div></div>
+      </button>
+    </div>
+    <div class="road" id="road">
+      <div class="rt"><h3>Primer <span class="it">mes</span></h3><span class="mono" style="opacity:.55">Días 1 — 30</span></div>
+      <div class="gantt" id="gantt">
+        <div class="g-grid" id="ggrid"></div>
+        <div class="scrub" id="scrub" data-l="Día 1"></div>
+        <div class="g-row g-head"><div class="lb"></div><div>
+          <div class="g-lane">
+            <div class="ph a" style="grid-column:1/15">Días 1–14</div>
+            <div class="ph b" style="grid-column:15/31;margin-left:3px">Días 15–30</div>
+            <div class="ph c" style="grid-column:31/37;margin-left:3px">02</div>
+          </div>
+          <div class="g-lane">
+            <span class="wk" style="grid-column:1/8">SEM 1</span><span class="wk" style="grid-column:8/15">SEM 2</span><span class="wk" style="grid-column:15/22">SEM 3</span><span class="wk" style="grid-column:22/31">SEM 4</span><span class="wk" style="grid-column:31/37">E-COMMERCE</span>
+          </div>
+        </div></div>
+        <div class="g-row" data-a="1" data-b="14"><div class="lb">Onboarding y análisis inicial<small>Audiencias · Objetivos</small></div><div class="g-lane"><div class="seg s1" style="grid-column:1/15" data-a="1" data-b="14">Análisis y estrategia</div></div></div>
+        <div class="g-row" data-a="1" data-b="14"><div class="lb">Setup de cuentas publicitarias<small>En paralelo</small></div><div class="g-lane"><div class="seg s2" style="grid-column:1/15;--d:.15s" data-a="1" data-b="14">Setup y configuración</div></div></div>
+        <div class="g-row" data-a="15" data-b="28"><div class="lb">Lanzamiento de campañas</div><div class="g-lane"><div class="seg s3 gap" style="grid-column:15/29;--d:.5s" data-a="15" data-b="28">Campañas activas · Revisión diaria</div></div></div>
+        <div class="g-row" data-a="15" data-b="28"><div class="lb">Producción inicial<small>+ Capacitación a Camila</small></div><div class="g-lane">
+          <div class="seg s4 gap" style="grid-column:15/19;--d:.7s" data-a="15" data-b="18">Producción</div>
+          <div class="seg s4 gap" style="grid-column:19/24;--d:.85s;opacity:.85" data-a="19" data-b="23">Capacitación</div>
+          <div class="seg s4 gap" style="grid-column:24/29;--d:1s;opacity:.7" data-a="24" data-b="28">Edición</div>
+        </div></div>
+        <div class="g-row" data-a="29" data-b="30"><div class="lb">Reporte y ajuste<small>Fin de mes</small></div><div class="g-lane"><div class="seg s5 gap" style="grid-column:29/31;--d:1.2s" data-a="29" data-b="30">↻</div></div></div>
+        <div class="g-row" data-a="31" data-b="36"><div class="lb">Propuesta e-commerce<small>Con todo armado</small></div><div class="g-lane"><div class="seg s6 gap" style="grid-column:31/37;--d:1.45s" data-a="31" data-b="36">Propuesta</div></div></div>
+        <div class="g-ctrl"><button class="play" id="gplay" type="button"><svg width="10" height="12" viewBox="0 0 10 12"><path id="gico" d="M0 0l10 6-10 6z" fill="currentColor"/></svg>Recorrer el mes</button><input type="range" id="gday" min="1" max="33" value="1" aria-label="Día del mes"></div>
+      </div>
+      <p class="note"><svg width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor"/><path d="M8 4v5M8 11v1" stroke="currentColor" stroke-width="1.5"/></svg>Nuestra recomendación es comenzar a trabajar sobre esta segunda etapa una vez iniciado y avanzado el proceso de acompañamiento mensual, de modo que el desarrollo del canal online pueda nutrirse del análisis comercial, la estrategia y los aprendizajes obtenidos durante ese período.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 01 SERVICIO -->
+<section class="sec purple" id="servicio">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="label mono">(04)</div><h2 class="h2 rv">01. Marketing digital <span class="it" style="color:var(--lilac-3)">y edición de contenidos</span></h2></div>
+    </div>
+    <div class="svc">
+      <article class="card rv"><div class="tp"><span class="mono" style="opacity:.6">01</span><span class="arrow">↗</span></div><div><h3>Estrategia digital</h3><p>Análisis inicial del negocio, la competencia y la presencia digital actual. Definición de audiencias, establecimiento de objetivos y planificación de acciones en función de las prioridades comerciales.</p></div></article>
+      <article class="card rv"><div class="tp"><span class="mono" style="opacity:.6">02</span><span class="arrow">↗</span></div><div><h3>Campañas publicitarias</h3><p>Planificación, creación y gestión de campañas en plataformas digitales, con foco en ampliar el alcance, atraer públicos relevantes y generar oportunidades comerciales.</p></div></article>
+      <article class="card rv"><div class="tp"><span class="mono" style="opacity:.6">03</span><span class="arrow">↗</span></div><div><h3>Análisis y seguimiento</h3><p>Análisis periódico de resultados, elaboración de reportes y ajustes en la estrategia para mejorar el rendimiento de las acciones y acompañar la evolución del negocio.</p></div></article>
+      <article class="card rv"><div class="tp"><span class="mono" style="opacity:.6">04</span><span class="arrow">↗</span></div><div><h3>Edición y diseño de contenidos</h3><p>Modalidad híbrida: el equipo de Viegas graba y nos envía el material crudo; nosotros nos ocupamos del guion, la edición y el diseño de las piezas, listas para publicar.</p><p>Arrancamos con una producción inicial a cargo de 1250 para generar los primeros contenidos y capacitar a Camila en cómo encarar las siguientes producciones. Utilizamos herramientas IA aplicadas a la edición, optimización y generación de recursos visuales.</p><span class="ia"><i></i>IA</span></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- PLAN MENSUAL -->
+<section class="sec light" id="plan">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="label mono">(05)</div><h2 class="h2 rv">Planificación <span class="it">mensual</span></h2></div>
+    </div>
+    <div class="tabs rv" id="tabs">
+      <button class="tab on" data-t="0">Estrategia y seguimiento <small>Análisis · Resultados</small></button>
+      <button class="tab v" data-t="1">Campañas publicitarias <small>Meta</small></button>
+      <button class="tab" data-t="2">Edición de contenidos <small>Modalidad híbrida</small></button>
+      <button class="tab" data-t="3">Producción inicial <small>+ Capacitación</small></button>
+    </div>
+    <div class="panel-wrap">
+      <div class="panel on" data-p="0">
+        <div><span class="pill mono">Análisis · Resultados</span><h3>Estrategia y seguimiento</h3></div>
+        <ul class="chk">
+          <li>Análisis inicial del negocio, la competencia y la presencia digital actual.</li>
+          <li>Definición de audiencias y segmentos prioritarios.</li>
+          <li>Establecimiento de objetivos e indicadores de seguimiento.</li>
+          <li>Planificación mensual de acciones según las prioridades comerciales.</li>
+          <li>Recomendaciones de contenido para la gestión de redes que realiza el equipo de Viegas.</li>
+          <li>Recolección y análisis de métricas al final de cada mes para realizar los ajustes necesarios.</li>
+        </ul>
+      </div>
+      <div class="panel v" data-p="1">
+        <div>
+          <span class="pill mono">Meta</span><h3>Campañas publicitarias</h3>
+          <div class="cal" id="cal"><div class="grid"></div>
+            <div class="lg"><span><i></i>Revisión diaria de las campañas.</span><span><i class="a"></i>Ajuste cada 7 días de ser necesario.</span></div>
+          </div>
+        </div>
+        <ul class="chk">
+          <li>Creación de campañas de conversión, leads y/o alcance.</li>
+          <li>Creación de los conjuntos de anuncios, acorde al público objetivo.</li>
+          <li>Determinación del presupuesto publicitario.</li>
+          <li>Revisión diaria de las campañas.</li>
+          <li>Ajuste cada 7 días de ser necesario.</li>
+          <li>Reporte y análisis de resultados mensuales.</li>
+        </ul>
+      </div>
+      <div class="panel" data-p="2">
+        <div><span class="pill mono">Modalidad híbrida</span><h3>Edición de contenidos</h3>
+          <ol class="flow">
+            <li><div><span class="mono">Viegas</span>Graba y envía el material crudo</div></li>
+            <li><div><span class="mono">1250</span>Guion, edición y diseño de piezas</div></li>
+            <li><div><span class="mono">Viegas</span>Publica en sus redes</div></li>
+          </ol>
+          <div class="drive"><span class="fold"></span><span class="files"><i></i><i></i><i></i><i></i></span><span class="mono" style="opacity:.6">Vía Google Drive</span></div>
+        </div>
+        <ul class="chk">
+          <li>Ideas y guiones de contenido alineados a la estrategia, para orientar cada grabación.</li>
+          <li>Edición de reels y videos a partir del material crudo.</li>
+          <li>Diseño de historias y publicaciones.</li>
+          <li>Diseño y edición de los creativos para las campañas publicitarias.</li>
+          <li><span>Implementación de&nbsp;<span class="ia">IA GENERATIVA</span>&nbsp;cuando se requiera.</span></li>
+          <li>Entrega de las piezas finales en una carpeta de Google Drive, listas para publicar.</li>
+        </ul>
+      </div>
+      <div class="panel" data-p="3">
+        <div><span class="pill mono">+ Capacitación</span><h3>Producción inicial</h3><p class="body" style="margin-top:22px;max-width:38ch;opacity:.85">Una única producción a cargo de 1250 para arrancar con contenido propio y dejar al equipo de Viegas preparado para grabar de forma autónoma.</p></div>
+        <div>
+          <ul class="chk">
+            <li>Producción inicial con nuestro equipo para generar los primeros contenidos.</li>
+            <li>Capacitación a Camila sobre cómo encarar las producciones: encuadre, luz, sonido y formatos.</li>
+            <li>Pautas de grabación para las siguientes producciones, que realiza el equipo de Viegas.</li>
+            <li>Edición del material de la producción inicial.</li>
+          </ul>
+          <p class="foot-note">Las producciones adicionales a cargo de 1250 se cotizan por separado.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRESUPUESTO -->
+<section class="sec purple" id="presupuesto">
+  <div class="wrap">
+    <div class="bud-top">
+      <div><div class="label mono">(06)</div><h2 class="h2 rv">Presupuesto</h2></div>
+      <div class="vg rv"><img src="img/viegas.png" alt="Viegas"></div>
+    </div>
+
+    <div class="plan rv">
+      <div class="l">
+        <span class="n">01</span>
+        <h3>Mkt digital +<br>edición</h3>
+        <ul><li>Estrategia digital: análisis inicial, audiencias y objetivos</li><li>Planificación y gestión de campañas publicitarias</li><li>Análisis de resultados y seguimiento</li><li>Edición y diseño de contenidos (modalidad híbrida)</li></ul>
+        <div class="months" id="months" title="1 producción inicial"></div>
+        <span class="chip">1 PRODUCCIÓN <b>INICIAL</b> + CAPACITACIÓN</span>
+      </div>
+      <div class="r">
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 1l2.9 7.6L23 9l-6.3 5.2L18.8 23 12 18.5 5.2 23l2.1-8.8L1 9l8.1-.4z"/></svg>
+        <div><span class="mono" style="opacity:.6">Incluye</span><p class="inc">Diseño e implementación de landing pages de producto orientadas a conversión.</p></div>
+        <div>
+          <div class="price"><b>$<span data-money="1600000">1.600.000</span></b><span class="iva">+ IVA</span></div>
+          <em style="font-family:var(--serif);font-style:italic;font-size:24px">mensual</em>
+          <div class="terms" style="margin-top:18px"><i>Pago mensual anticipado</i><span>Valor actualizable cada 3 meses según IPC.</span><span>Producciones adicionales y piezas de diseño puntuales se cotizan por separado.</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="plan e rv">
+      <div class="l"><span class="n">02</span><h3>E-commerce</h3></div>
+      <div class="r">
+        <svg class="star" viewBox="0 0 24 24" fill="#c9b8ff"><path d="M12 1l2.9 7.6L23 9l-6.3 5.2L18.8 23 12 18.5 5.2 23l2.1-8.8L1 9l8.1-.4z"/></svg>
+        <div><span class="mono" style="opacity:.6">Incluye</span></div>
+        <div>
+          <div class="price"><b class="quote">A <span class="it">cotizar</span></b></div>
+          <div class="terms" style="margin-top:18px"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="big">1250</div>
+    <div class="row"><svg viewBox="0 0 230 300" fill="currentColor"><use href="#lg"/></svg><span class="mono">Creative Brand Marketing</span><span class="mono">1250 × Viegas</span></div>
+  </div>
+</footer>
+
+<script>
+(()=>{
+const $=(s,c=document)=>c.querySelector(s), $$=(s,c=document)=>[...c.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* cursor */
+const cur=$('#cur');
+addEventListener('pointermove',e=>{cur.style.left=e.clientX+'px';cur.style.top=e.clientY+'px'});
+document.addEventListener('pointerover',e=>{cur.classList.toggle('big',!!e.target.closest('a,button,.node,.steps li,.card,input'))});
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+$$('.rv,#road').forEach(el=>io.observe(el));
+
+/* counters */
+const fmt=n=>n.toLocaleString('es-AR');
+const cio=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting) return; cio.unobserve(e.target);
+  const el=e.target, to=+(el.dataset.count||el.dataset.money), t0=performance.now(), d=reduce?0:1600;
+  const tick=t=>{const p=d?Math.min(1,(t-t0)/d):1, v=Math.round(to*(1-Math.pow(1-p,3))); el.textContent=el.dataset.money?fmt(v):v; if(p<1) requestAnimationFrame(tick)};
+  requestAnimationFrame(tick);
+}),{threshold:.6});
+$$('[data-count],[data-money]').forEach(el=>cio.observe(el));
+
+/* nav + progress + scroll fx */
+const nav=$('#nav'), bar=$('#bar'), links=$$('#menu a'), secs=links.map(a=>$(a.getAttribute('href')));
+const rt=$('#rt'); rt.innerHTML=rt.textContent.split(' ').map(w=>`<span>${w}</span>`).join(' '); const rw=$$('span',rt);
+const photo=$('#photo img'), ring=$('#ring');
+function onScroll(){
+  const y=scrollY, h=document.documentElement.scrollHeight-innerHeight;
+  bar.style.width=(y/h*100)+'%'; nav.classList.toggle('solid',y>40);
+  let cur=-1; secs.forEach((s,i)=>{if(s && s.getBoundingClientRect().top<innerHeight*.4) cur=i}); links.forEach((a,i)=>a.classList.toggle('on',i===cur));
+  // word reveal
+  const r=rt.getBoundingClientRect(), p=Math.min(1,Math.max(0,(innerHeight*.85-r.top)/(r.height+innerHeight*.35)));
+  const n=Math.round(p*rw.length); rw.forEach((w,i)=>w.classList.toggle('lit',i<n));
+  // parallax
+  if(!reduce){const pr=photo.parentElement.getBoundingClientRect(); photo.style.transform=`translateY(${(pr.top/innerHeight)*-60-30}px)`;
+    ring.style.transform=`translateY(calc(-50% + ${y*.25}px)) rotate(${y*.05}deg)`;}
+}
+addEventListener('scroll',onScroll,{passive:true}); addEventListener('resize',onScroll); onScroll();
+
+/* pillars hover cycle */
+const pil=$$('#pillars li'); let pi=0;
+setInterval(()=>{if($('#pillars:hover'))return; pil.forEach(l=>l.classList.remove('on')); pil[pi%pil.length].classList.add('on'); pi++},1800);
+
+/* 360 wheel */
+const names=['Pensamos','Definimos','Ejecutamos','Medimos','Evolucionamos'], N=names.length, R=210, C=300;
+const rot=$('#rot'), stepsL=$$('#steps li'), prog=$('#prog'), circ=2*Math.PI*R;
+let html='';
+for(let i=0;i<N;i++){ // arrows between nodes
+  const a1=(i/N)*2*Math.PI-Math.PI/2+.22, a2=((i+1)/N)*2*Math.PI-Math.PI/2-.22;
+  html+=`<path d="M${C+R*Math.cos(a1)},${C+R*Math.sin(a1)} A${R},${R} 0 0 1 ${C+R*Math.cos(a2)},${C+R*Math.sin(a2)}" fill="none" stroke="rgba(165,139,255,.35)" stroke-width="1" marker-end="url(#ah)"/>`;
+}
+names.forEach((n,i)=>{
+  const a=(i/N)*2*Math.PI-Math.PI/2, x=C+R*Math.cos(a), y=C+R*Math.sin(a), lx=C+(R+62)*Math.cos(a), ly=C+(R+62)*Math.sin(a);
+  html+=`<g class="node" data-i="${i}"><g class="nr" style="transform-origin:${x}px ${y}px"><circle class="bg" cx="${x}" cy="${y}" r="30"/><text x="${x}" y="${y}">0${i+1}</text><text class="lbl" x="${lx}" y="${ly}">${n}</text></g></g>`;
+});
+rot.innerHTML=html;
+const nodes=$$('.node',rot), nrs=$$('.nr',rot), cn=$('#cn'), cd=$('#cd'), cyc=$('#cyc');
+let act=0, turn=0, timer=null; const DUR=4200;
+function go(i,user){
+  const diff=((i-act)%N+N)%N; turn+=diff===0?0:diff; act=i;
+  const deg=-turn*360/N; rot.style.transform=`rotate(${deg}deg)`;
+  nrs.forEach(g=>g.style.transform=`rotate(${-deg}deg)`); nrs.forEach(g=>g.style.transition='transform 1.1s cubic-bezier(.2,.7,.1,1)');
+  nodes.forEach((n,k)=>n.classList.toggle('on',k===i));
+  stepsL.forEach((l,k)=>{l.classList.remove('on'); if(k===i){void l.offsetWidth; l.classList.add('on')}});
+  cn.textContent='0'+(i+1); $('#cnm').textContent=names[i]; cd.textContent=Math.round(i*360/N)+'°';
+  prog.style.strokeDashoffset=circ*(1-(i+1)/N);
+  clearTimeout(timer); if(!reduce) timer=setTimeout(()=>go((act+1)%N),DUR);
+}
+nodes.forEach(n=>n.addEventListener('click',()=>go(+n.dataset.i,1)));
+stepsL.forEach((l,i)=>l.addEventListener('click',()=>go(i,1)));
+cyc.addEventListener('mouseenter',()=>{cyc.classList.add('paused');clearTimeout(timer)});
+cyc.addEventListener('mouseleave',()=>{cyc.classList.remove('paused');go(act)});
+let started=false; new IntersectionObserver(es=>{if(es[0].isIntersecting&&!started){started=true;go(0)}},{threshold:.3}).observe(cyc);
+// swipe/drag rotate
+let sx=null; const wh=$('.wheel'); wh.addEventListener('pointerdown',e=>sx=e.clientX); addEventListener('pointerup',e=>{if(sx===null)return; const dx=e.clientX-sx; sx=null; if(Math.abs(dx)>40) go(((act+(dx<0?1:-1))%N+N)%N)});
+
+/* accordion */
+$$('[data-acc]').forEach(b=>b.addEventListener('click',()=>b.classList.toggle('open')));
+
+/* tabs */
+const tabs=$$('#tabs .tab'), panels=$$('.panel');
+tabs.forEach(t=>t.addEventListener('click',()=>{
+  tabs.forEach(x=>x.classList.toggle('on',x===t)); panels.forEach(p=>p.classList.toggle('on',p.dataset.p===t.dataset.t));
+  const p=panels[+t.dataset.t]; $$('.chk li',p).forEach((li,i)=>{li.style.animation='none';void li.offsetWidth;li.style.animation='';li.style.animationDelay=(i*.07)+'s'});
+  if(t.dataset.t==='1') runCal();
+}));
+$$('.chk').forEach(u=>$$('li',u).forEach((li,i)=>li.style.animationDelay=(i*.07)+'s'));
+
+/* campaign calendar */
+const cg=$('#cal .grid'); for(let d=1;d<=28;d++) cg.insertAdjacentHTML('beforeend',`<div class="d${d%7===0?' adj':''}">${d}</div>`);
+const cells=$$('.d',cg); let calT;
+function runCal(){clearInterval(calT); cells.forEach(c=>c.classList.remove('seen')); let k=0;
+  calT=setInterval(()=>{if(k>=cells.length){clearInterval(calT); setTimeout(()=>$('.panel.on[data-p="1"]')&&runCal(),2200); return} cells[k++].classList.add('seen')}, reduce?0:110);}
+
+/* months (producción inicial) */
+const mo=$('#months'); for(let m=0;m<12;m++) mo.insertAdjacentHTML('beforeend',`<i class="${m===0?'p':''}"></i>`);
+
+
+/* card glow */
+$$('.card').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(); c.style.setProperty('--mx',(e.clientX-r.left)+'px'); c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
+})();
+
+/* gantt primer mes */
+(()=>{const g=document.querySelector('#gantt'); if(!g) return;
+const grid=g.querySelector('#ggrid'); for(let c=1;c<=36;c++) grid.insertAdjacentHTML('beforeend',`<i class="${c===31?'e':([1,8,15,22].includes(c)?'w':'')}"></i>`);
+const sl=g.querySelector('#gday'), sc=g.querySelector('#scrub'), rows=[...g.querySelectorAll('.g-row[data-a]')], segs=[...g.querySelectorAll('.seg')];
+const play=g.querySelector('#gplay'), ico=g.querySelector('#gico'); let tm=null;
+function set(v,mark=true){ v=+v; const col=v<=30?v:31+(v-31)*2.5;
+  const lane=g.querySelector('.g-row[data-a] .g-lane').getBoundingClientRect(), gr=g.getBoundingClientRect();
+  sc.style.left=(lane.left-gr.left+lane.width*((col-.5)/36))+'px';
+  const r0=rows[0].getBoundingClientRect(), r1=rows[rows.length-1].getBoundingClientRect(); sc.style.top=(r0.top-gr.top+18)+'px'; sc.style.bottom=(gr.bottom-r1.bottom)+'px';
+  sc.dataset.l=v<=30?('Día '+v):'E-commerce';
+  rows.forEach(r=>r.classList.toggle('dim',mark&&!(col>=+r.dataset.a&&col<=+r.dataset.b)));
+  segs.forEach(s=>s.classList.toggle('now',mark&&col>=+s.dataset.a&&col<=+s.dataset.b));
+  sl.style.setProperty('--p',((v-1)/(sl.max-1)*100)+'%');}
+function stop(){clearInterval(tm);tm=null;ico.setAttribute('d','M0 0l10 6-10 6z')}
+sl.addEventListener('input',()=>{stop();set(sl.value)});
+play.addEventListener('click',()=>{ if(tm){stop();return} if(+sl.value>=+sl.max) sl.value=1; ico.setAttribute('d','M0 0h3v12H0zM7 0h3v12H7z');
+  tm=setInterval(()=>{ if(+sl.value>=+sl.max){stop();setTimeout(()=>{if(!tm)set(sl.value,false)},1600);return} sl.value=+sl.value+1; set(sl.value)},260)});
+addEventListener('resize',()=>set(sl.value,!!tm)); set(1,false);
+let auto=false; new IntersectionObserver(es=>{if(es[0].isIntersecting&&!auto&&!matchMedia('(prefers-reduced-motion: reduce)').matches){auto=true;setTimeout(()=>{if(!tm)play.click()},1900)}},{threshold:.5}).observe(g);
+})();
+</script>
+</body>
+</html>
