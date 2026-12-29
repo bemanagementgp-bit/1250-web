@@ -9,12 +9,19 @@
   <meta property="og:title" content="<%= title %>">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="<%= t.locale %>">
-  <meta property="og:image" content="<%= locals.ogImage || '/media/1250-1080.jpg' %>">
+  <meta property="og:site_name" content="1250">
+  <meta property="og:image" content="<%= siteUrl + (locals.ogImage || '/media/1250-1080.jpg') %>">
+  <meta name="twitter:card" content="summary_large_image">
   <% if (locals.noindex) { %>
   <meta name="robots" content="noindex, nofollow">
   <% } else { %>
-  <link rel="alternate" hreflang="es" href="<%= alt.es %>">
-  <link rel="alternate" hreflang="en" href="<%= alt.en %>">
+  <%# canonical y hreflang van con URL completa, como pide Google %>
+  <link rel="canonical" href="<%= siteUrl + alt[lang] %>">
+  <meta property="og:url" content="<%= siteUrl + alt[lang] %>">
+  <link rel="alternate" hreflang="es" href="<%= siteUrl + alt.es %>">
+  <link rel="alternate" hreflang="en" href="<%= siteUrl + alt.en %>">
+  <link rel="alternate" hreflang="x-default" href="<%= siteUrl + alt.es %>">
+  <script type="application/ld+json"><%- JSON.stringify(orgJsonLd).replace(/</g, '\\u003c') %></script>
   <% } %>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">

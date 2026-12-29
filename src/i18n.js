@@ -15,9 +15,9 @@ const t = {
   es: {
     locale: 'es_AR',
     meta: {
-      home: '1250 — Identidad y diseño de espacios',
-      works: 'Proyectos — 1250',
-      about: 'Agencia — 1250',
+      home: '1250 — Estudio de branding y diseño de espacios en La Plata',
+      works: 'Proyectos de branding, interiorismo y señalética — 1250',
+      about: 'Agencia de diseño en La Plata — 1250',
       contact: 'Contacto — 1250',
       notFound: 'No encontrado — 1250',
       description: 'Agencia de diseño y comunicación especializada en identidad y diseño de espacios.',
